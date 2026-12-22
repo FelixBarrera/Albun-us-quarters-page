@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1797961630890,
+  "timestamp": 1797961949496,
   "index": "/Albun-us-quarters-page/index.html",
   "assetGroups": [
     {
@@ -17,9 +17,9 @@
         "/Albun-us-quarters-page/icons/icon-192.png",
         "/Albun-us-quarters-page/icons/icon-512.png",
         "/Albun-us-quarters-page/index.html",
-        "/Albun-us-quarters-page/main-D5FLL4LO.js",
+        "/Albun-us-quarters-page/main-3TMZWK2G.js",
         "/Albun-us-quarters-page/manifest.webmanifest",
-        "/Albun-us-quarters-page/styles-TM5JEHHV.css"
+        "/Albun-us-quarters-page/styles-6RLG3O7F.css"
       ],
       "patterns": []
     },
@@ -47,10 +47,10 @@
     "/Albun-us-quarters-page/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
     "/Albun-us-quarters-page/icons/icon-192.png": "c95aca540b0411f0305cfc99aa0f0548c91b1ab2",
     "/Albun-us-quarters-page/icons/icon-512.png": "95d5a49424eccc7726043a1b8c717ee81d002fc5",
-    "/Albun-us-quarters-page/index.html": "6c30f612252845e44f69b9e7b8986814ccda4b9f",
-    "/Albun-us-quarters-page/main-D5FLL4LO.js": "bac96cffaa2c42a69b0495d3bfe98043abcad7c4",
+    "/Albun-us-quarters-page/index.html": "ca6e32901702407234de63e072936a4becfcd998",
+    "/Albun-us-quarters-page/main-3TMZWK2G.js": "524301ccd4956ca21c44ca896f134f58490346d0",
     "/Albun-us-quarters-page/manifest.webmanifest": "1663afa4bae539b158d9a8a843b2be5348293089",
-    "/Albun-us-quarters-page/styles-TM5JEHHV.css": "83fcc25df74f24183a25567a81ed4bd9e15e9aea",
+    "/Albun-us-quarters-page/styles-6RLG3O7F.css": "cff96d66ef3a7e7470da3401e8684c1c99d1c8d0",
     "/Albun-us-quarters-page/tesseract/core/tesseract-core-lstm.wasm.js": "3bcb00bce79c5dc354731c2d259f274728cc78ea",
     "/Albun-us-quarters-page/tesseract/core/tesseract-core-relaxedsimd-lstm.wasm.js": "97a21b93f6bbe4978b1a684270678194e39d4c0d",
     "/Albun-us-quarters-page/tesseract/core/tesseract-core-simd-lstm.wasm.js": "0aa39048693ad056820b35880afb911e235533ae",
